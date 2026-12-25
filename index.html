@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Himanshi ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle,#42101f,#090509 75%);color:white;font-family:Georgia,serif;text-align:center;min-height:100vh;overflow-x:hidden}
+.container{max-width:600px;margin:50px auto;padding:30px 20px}
+h1{color:#ff8eac;font-size:38px}h2{color:#ffc1d2}
+p{line-height:1.9;font-size:17px;color:#f8dce5}
+.card{background:#ffffff10;border:1px solid #ff9ab544;border-radius:25px;padding:25px 18px;margin:22px 0;box-shadow:0 0 25px #ff315322}
+.heart{font-size:75px;animation:beat 1s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+button{padding:14px 24px;border:0;border-radius:30px;background:linear-gradient(90deg,#ff426f,#ff9ab6);color:white;font-size:16px;cursor:pointer;margin:10px}
+button:hover{transform:scale(1.06)}
+.hidden{display:none}
+#message{color:#ffc1d2;font-size:20px;line-height:1.8}
+.rose{position:fixed;bottom:-30px;animation:rise 8s linear forwards;pointer-events:none}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="heart">❤️</div>
+<h1>Hey Himanshi!</h1>
+<h2>My Gulabo 🌹</h2>
+<div class="card">
+<p>I don't know how to explain everything I feel, but I know one thing...</p>
+<p>You make ordinary moments feel special. And your smile? That's something I never want to lose.</p>
+<button onclick="openLetter()">Open Your Letter 💌</button>
+</div>
+<div id="letter" class="card hidden">
+<h2>Dear Gulabo ❤️</h2>
+<p>If I could choose one person to make smile today, tomorrow and every day, I would choose you.</p>
+<p>I don't promise a perfect love story. I promise honesty, respect, care and genuine efforts.</p>
+<p>You don't have to be perfect. Just be yourself, my beautiful Gulabo. 🌹</p>
+</div>
+<div class="card">
+<h2>A Little Question 🥺</h2>
+<p>Can I be one of the reasons behind your beautiful smile?</p>
+<button onclick="cute()">YES ❤️</button>
+<button onclick="cute()">Of course! 🥰</button>
+<p id="answer"></p>
+</div>
+<div class="card">
+<h2>Our Little Love Story ✨</h2>
+<p>One girl named Himanshi.<br>One nickname called Gulabo.<br>And one person who wants to make her feel special.</p>
+</div>
+<div class="card">
+<h2>One Last Question 💍</h2>
+<p>Gulabo, will you let me keep making beautiful memories with you?</p>
+<button onclick="proposal()">YES, ALWAYS ❤️</button>
+<p id="final"></p>
+</div>
+<h2>Made with lots of love ❤️</h2>
+<p>For Himanshi, my Gulabo 🌹</p>
+</div>
+<script>
+function openLetter(){document.getElementById("letter").style.display="block";}
+function cute(){document.getElementById("answer").textContent="You just made my day, Gulabo! 🥹❤️";}
+function proposal(){document.getElementById("final").textContent="No pressure, just a heart full of feelings. I hope we keep choosing happiness, honesty and each other. ❤️🌹";}
+function createRose(){let r=document.createElement("div");r.className="rose";r.textContent=Math.random()>.5?"🌹":"❤️";r.style.left=Math.random()*100+"vw";r.style.fontSize="25px";document.body.appendChild(r);setTimeout(()=>r.remove(),8000);}
+setInterval(createRose,800);
+</script>
+</body>
+</html>
